@@ -47,8 +47,8 @@ flowchart LR
 ## 📸 Dashboard Preview
 
 <img width="1296" height="703" alt="P031" src="https://github.com/user-attachments/assets/12cfa75d-87ff-4557-9d87-fbe07b99cdff" />
-<img width="1406" height="754" alt="P033" src="https://github.com/user-attachments/assets/e97db082-2d01-4e9a-9bfc-e1b4f393825f" />
 <img width="1397" height="729" alt="P032" src="https://github.com/user-attachments/assets/6e439c99-e8a0-4ff9-a5db-16ef6e0f503f" />
+<img width="1406" height="754" alt="P033" src="https://github.com/user-attachments/assets/e97db082-2d01-4e9a-9bfc-e1b4f393825f" />
 
 
 ---
